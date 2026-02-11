@@ -11,7 +11,6 @@ st.title("Customer Churn Prediction (ANN)")
 inputs = []
 feature_names = [
     "tenure","MonthlyCharges","TotalCharges",
-    # add your remaining 17 feature names here
 ]
 
 for name in feature_names:
